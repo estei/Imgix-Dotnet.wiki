@@ -1,9 +1,9 @@
 # Automatic
 [Api Documentation - Automatic](https://www.imgix.com/docs/reference/automatic)
 
-This namespace contains the Imgix namespace operations.
+This namespace contains the Imgix automatic operations.
 
-## Auto
+## Auto (auto)
 [Api Documentation - Automatic - auto](https://www.imgix.com/docs/reference/automatic#param-auto)
 
 Auto adds the `auto` parameter to the url. 
